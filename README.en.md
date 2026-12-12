@@ -2,7 +2,7 @@
 
 [简体中文](README.md) · [Skill entry point](SKILL.md)
 
-A public edition of the original Zhiyan Library skill. It helps you separate what people did from what you think they meant, find what is holding an interaction back, and decide on one respectful next step.
+Dating & Relationship Coach is a bilingual skill that distills practical ideas from dozens of books on dating, social communication, and relationships. It helps you separate observed behavior from guesses about motives, assess mutual interest and effort, and choose one next step that respects both people's boundaries.
 
 **Use it for:** meeting people, joining group conversations, texting, asking someone out, expressing interest, clarifying relationship or physical boundaries, repairing conflict, accepting rejection, and ending a relationship.
 
